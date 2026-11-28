@@ -1,0 +1,20 @@
+{
+  "name": "Recipe Agent",
+  "description": "Finds recipes and builds shopping lists.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    { "url": "https://agent.example.com/a2a", "protocolBinding": "JSONRPC", "protocolVersion": "1.0" }
+  ],
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "skills": [
+    {
+      "id": "find-recipe",
+      "name": "Find a recipe",
+      "description": "Returns recipes that match ingredients or a dish name.",
+      "tags": ["cooking", "recipes"],
+      "examples": ["A vegetarian dinner using chickpeas"]
+    }
+  ]
+}
