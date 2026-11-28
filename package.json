@@ -1,0 +1,15 @@
+{
+  "name": "a2a-card-validator",
+  "version": "1.0.0",
+  "description": "Validate A2A (Agent2Agent) agent cards against the 0.3 and 1.0 layouts. Zero dependencies.",
+  "type": "module",
+  "main": "validate.js",
+  "exports": "./validate.js",
+  "bin": { "a2a-card-validator": "cli.js" },
+  "files": ["validate.js", "cli.js"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["a2a", "agent2agent", "agent-card", "validator", "ai-agents"],
+  "homepage": "https://a2ascout.com",
+  "license": "MIT"
+}
